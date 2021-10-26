@@ -1,4 +1,4 @@
-[Previous](wiki/2%29+Installation) | [Next](wiki/4%29+Plugins)
+[Previous](2%29+Installation) | [Next](4%29+Plugins)
 
 -----
 > [1) Launching the game](#launching-the-game)
@@ -228,7 +228,7 @@ You used the Lutris build on Windows or didn't follow the instructions, you sill
 
 ## The game is cropped or zoomed
 Re-enable the Scale Component (in PD Launcher → Components).   
-If it doesn't work, try [disabling DPI scaling](#high-dpi-displays-windows). Also, [verify your files](wiki/2%29+Installation#verification).
+If it doesn't work, try [disabling DPI scaling](#high-dpi-displays-windows). Also, [verify your files](2%29+Installation#verification).
 
 ## Motions are too slow or too fast, or stutter
 The game is designed to run constantly at 60 FPS. If you have a high-refresh-rate monitor or if your computer isn't fast enough, motions will not be interpolated and therefore will look too fast or too slow.   
@@ -242,7 +242,7 @@ This is usually caused by Windows's DWM. To work around this, switch between the
 Please avoid skipping any steps.
 - Update PD Loader   
 - Clean-reinstall PD Loader (delete the plugins folder before reinstalling)   
-- [Verify your files](wiki/2%29+Installation#verification)   
+- [Verify your files](2%29+Installation#verification)   
 - Delete all mdata except the official M215, M220, M230, M240, M250, M260, M270   
 - ~~Disable rumble~~ (fixed)   
 - Disconnect all controllers and virtual input devices   
@@ -261,7 +261,7 @@ Please avoid skipping any steps.
 - If you have edited any .ini file with Notepad, restore the original file
 - Undo any overclock you've applied
 - Make sure you have enough available RAM and free disk space (on both the system and the game drives)
-- Do a __clean__ install of the graphics driver ([NVIDIA 446](wiki/Archived%20NVIDIA%20drivers) recommended)
+- Do a __clean__ install of the graphics driver ([NVIDIA 446](Archived%20NVIDIA%20drivers) recommended)
 - Do the above, but remove the old driver with [https://www.wagnardsoft.com/](DDU) in __safe mode__
 - Exclude the game folder from your antivirus (risky if you're using 3rd-party plugins/patches)
 - Use a Windows restore point (if the game worked before)
@@ -303,4 +303,4 @@ For example, select a module, press 1, then select another module to use its hai
 Note that DivaWig is currently unstable and disabled by default.
 
 -----
-[Previous](wiki/2%29+Installation) | [Next](wiki/4%29+Plugins)
+[Previous](2%29+Installation) | [Next](4%29+Plugins)
