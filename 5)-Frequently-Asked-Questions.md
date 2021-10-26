@@ -1,4 +1,4 @@
-[Previous](wiki/4%29+Plugins)
+[Previous](4%29+Plugins)
 
 -----
 > [1) FAQ](#faq)
@@ -8,7 +8,7 @@
 > - - [1.1.1) Launcher plugin](#launcher-plugin)
 
 # FAQ
-Only **NVIDIA** videocards are offcially supported by the game. AMD has beta-level support using the [AMD Compatibility Pack](wiki/AMD+Compatibility+Pack) and Intel GPUs cannot support the game's 3D graphics at this stage (DivaImGui can get 2D graphics working). On computers with multiple GPUs, such as most laptops, the game must be set to run on the NVIDIA GPU manually.
+Only **NVIDIA** videocards are offcially supported by the game. AMD has beta-level support using the [AMD Compatibility Pack](AMD+Compatibility+Pack) and Intel GPUs cannot support the game's 3D graphics at this stage (DivaImGui can get 2D graphics working). On computers with multiple GPUs, such as most laptops, the game must be set to run on the NVIDIA GPU manually.
 
 **Linux** can run the game with **Wine**, for audio you must use the DivaSound plugin.
 WMV movie videos are not supported and it is recommended to set **No_Movies** to **1** to prevent crashes when the game attempts to load a movie.
@@ -41,4 +41,4 @@ This is a stripdown of [**ThirteenAG's** Ultimate ASI Loader v4.47](https://gith
 * Requires **C++/CLI support for v142 build tools (14.21)**.
 
 -----
-[Previous](wiki/4%29+Plugins)
+[Previous](4%29+Plugins)
