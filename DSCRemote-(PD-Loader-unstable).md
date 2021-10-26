@@ -1,0 +1,4 @@
+- Connect via TCP/IP
+- Default port is 8139; can be changed
+- Send the opcode and parameters in decimal, one at a time
+- Send `i` to inject
