@@ -1,4 +1,4 @@
-[Previous](wiki/1%29+About%2C+Licence) | [Next](wiki/3%29+Usage%2C+Modules+%28Costumes%29%2C+Troubleshooting)
+[Previous](1%29+About%2C+Licence) | [Next](3%29+Usage%2C+Modules+%28Costumes%29%2C+Troubleshooting)
 
 -----
 > [1) System Requirements](#system-requirements)
@@ -22,9 +22,9 @@
 # System Requirements
 * 64-bit CPU (x86_64)
 * 2 GB of RAM
-* NVIDIA GPU recommended (Fermi-based or newer required for 3D rendering) and [→ the latest driver](https://www.nvidia.com/download). If you get crashes or black screen in movie PVs, do a clean install or downgrade to [version 446](wiki/Archived+NVIDIA+drivers) instead (again, do a clean install).
+* NVIDIA GPU recommended (Fermi-based or newer required for 3D rendering) and [→ the latest driver](https://www.nvidia.com/download). If you get crashes or black screen in movie PVs, do a clean install or downgrade to [version 446](Archived+NVIDIA+drivers) instead (again, do a clean install).
     * However, if you have an Intel GPU (or a generic or old GPU that supports OpenGL ~2.1), check out [→ this tutorial](https://github.com/lybxlpsv/DivaImGui/wiki/AMD-and-Intel-Guide) but use [→ this version of DivaImGui](https://cdn.discordapp.com/attachments/613450757227937792/844645266204393482/release_x64.zip)
-    * Or if you have an AMD GPU, you can make use of the unofficial [AMD compatibility](wiki/AMD+Compatibility)
+    * Or if you have an AMD GPU, you can make use of the unofficial [AMD compatibility](AMD+Compatibility)
 * Windows Vista SP2¹/7 SP1/8.x/10/11 (64-bit), GNU/Linux (64-bit), macOS 10.14 Mojave²
 * Your own dump of PDAFT version "7.10" without any modifications
 * Your own dump of the official MDATA (optional)
@@ -58,7 +58,7 @@ Note that you may have **dinput8.dll** instead of **dnsapi.dll**. They're exactl
 
 Files required to make the MDATA available in the game are included¹ ("ram/databank/PvList\*" files).
 
-Now [verify your game data](#verification), then see the next page for troubleshooting and controller configuration. See [Known issues](wiki/3%29+Usage%2C+Modules+%28Costumes%29%2C+Troubleshooting#known-issues), as well.
+Now [verify your game data](#verification), then see the next page for troubleshooting and controller configuration. See [Known issues](3%29+Usage%2C+Modules+%28Costumes%29%2C+Troubleshooting#known-issues), as well.
 
 To start the game on Windows, just run **diva.exe**.
 
@@ -95,7 +95,7 @@ Working 3.x build: [PD Loader](https://ci.appveyor.com/api/buildjobs/5kjb3cavl30
 
 7) In "Libraries," add two new DLL overrides: dinput8, dnsapi (native, builtin)
 
-8) [Disable movie playback](wiki/3%29+Usage%2C+Modules+%28Costumes%29%2C+Troubleshooting#movies--game-hanging-when-loading-certain-songs)    
+8) [Disable movie playback](3%29+Usage%2C+Modules+%28Costumes%29%2C+Troubleshooting#movies--game-hanging-when-loading-certain-songs)    
 
 9) If your GPU is **NVIDIA** Maxwell/Pascal or Turing/Ampere, select your GPU type manually.    
 If it is **AMD**, install [amdgpu-pro](https://www.amd.com/en/support/kb/release-notes/rn-amdgpu-unified-linux-21-10) and force-enable Novidia in Plugins -> Novidia -> Config    
@@ -170,7 +170,7 @@ Working 3.x build: [PD Loader](https://ci.appveyor.com/api/buildjobs/5kjb3cavl30
 
 > wine diva.exe
 
-11.1) [Disable movie playback](wiki/3%29+Usage%2C+Modules+%28Costumes%29%2C+Troubleshooting#movies--game-hanging-when-loading-certain-songs), DivaMovie, and ShaderPatch. Do NOT disable 3D rendering (even though it will not work), but disable everything else in the Details section, and manually set the window size to 1280x720 by typing it in the combobox
+11.1) [Disable movie playback](3%29+Usage%2C+Modules+%28Costumes%29%2C+Troubleshooting#movies--game-hanging-when-loading-certain-songs), DivaMovie, and ShaderPatch. Do NOT disable 3D rendering (even though it will not work), but disable everything else in the Details section, and manually set the window size to 1280x720 by typing it in the combobox
 
 11.1.1) If the launcher crashes, manually edit config.ini (e.g. with TextEdit) and change the following:
 
@@ -211,4 +211,4 @@ Just double click verify_base_game.sfv and verify_mount_data.sfv.
 Note that glut32.dll will fail if you replaced it with PD Loader's FreeGLUT, but that's fine.
 
 -----
-[Previous](wiki/1%29+About%2C+Licence) | [Next](wiki/3%29+Usage%2C+Modules+%28Costumes%29%2C+Troubleshooting)
+[Previous](1%29+About%2C+Licence) | [Next](3%29+Usage%2C+Modules+%28Costumes%29%2C+Troubleshooting)
