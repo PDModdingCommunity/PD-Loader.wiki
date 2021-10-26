@@ -1,10 +1,10 @@
 ## 2.5 series
 
 ### PD Loader 2.5 (26/02/2021)
-* [AMD GPU compatibility](wiki/AMD+GPU+Compatibility)
+* [AMD GPU compatibility](AMD+GPU+Compatibility)
 * NVIDIA Ampere GPU compatibility
 * Lag compensation
-* DualSense and other [controllers](wiki/3%29+Usage%2C+Modules+%28Costumes%29%2C+Troubleshooting#controllers://) are now supported natively
+* DualSense and other [controllers](3%29+Usage%2C+Modules+%28Costumes%29%2C+Troubleshooting#controllers://) are now supported natively
 * New launcher design with light and dark modes and Windows 10 Acrylic Blur
 * Patches can be turned on and off like plugins
 * More graphics settings, including toon force on/off and reflection/refraction resolution
