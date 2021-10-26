@@ -1,4 +1,4 @@
-[Previous](wiki/3%29+Usage%2C+Modules+%28Costumes%29%2C+Troubleshooting) | [Next](wiki/5%29+Frequently+Asked+Questions)
+[Previous](3%29+Usage%2C+Modules+%28Costumes%29%2C+Troubleshooting) | [Next](5%29+Frequently+Asked+Questions)
 
 -----
 > [1) Included plugins](#included-plugins)
@@ -84,4 +84,4 @@ Currently, DivaSound (the version in this repo) serves as an example of plugin c
 You can refer to its code for help.
 
 -----
-[Previous](wiki/3%29+Usage%2C+Modules+%28Costumes%29%2C+Troubleshooting) | [Next](wiki/5%29+Frequently+Asked+Questions)
+[Previous](3%29+Usage%2C+Modules+%28Costumes%29%2C+Troubleshooting) | [Next](5%29+Frequently+Asked+Questions)
