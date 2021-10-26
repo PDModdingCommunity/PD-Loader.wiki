@@ -1,0 +1,306 @@
+[Previous](wiki/2%29+Installation) | [Next](wiki/4%29+Plugins)
+
+-----
+> [1) Launching the game](#launching-the-game)
+> 
+> - [1.1) High-DPI displays (Windows)](#high-dpi-displays-windows)
+> 
+> - [1.2) Multiple GPUs / Laptops (NVIDIA Optimus)](#multiple-gpus--laptops-nvidia-optimus)
+> 
+> - [1.3) Movies / Game hanging when loading certain songs](#movies--game-hanging-when-loading-certain-songs)
+>
+> - - [1.3.1) Movie PVs crash / black screen](#movie-pvs-crash--black-screen)
+>
+> - - [1.3.2) Movies stutter](#movies-stutter)
+>
+> - - [1.3.3) Movies are corrupted](#movies-are-corrupted)
+> 
+> - [1.4) Sound and recording issues](#sound-and-recording-issues)
+>
+> - [1.5) Known issues](#known-issues)
+>
+> - - [1.5.1) FirewallAPI.dll error](#firewallapidll-error)
+>
+> - - [1.5.2) Continuous scrolling](#continuous-scrolling)
+>
+> - - [1.5.3) Noise on self shadows](#noise-on-self-shadows)
+> 
+> - - [1.5.4) Custom patches on Linux](#custom-patches-on-linux)
+> 
+> - - [1.5.5) Other issues](#other-issues)
+>
+> - [1.6) Controllers](#controllers)
+> 
+> - - [1.6.1) DualShock 4 / DualSense](#dualshock-4--dualsense)
+>
+> - - [1.6.2) Sixaxis / DualShock 3 (Windows)](#sixaxis--dualshock-3-windows)
+> 
+> - - [1.6.3) Joycons / Nintendo Switch Pro Controller (Windows)](#joycons--nintendo-switch-pro-controller-windows)
+> 
+> - - [1.6.4) Official HORI PS4 FT Controller with Slider](#official-hori-ps4-ft-controller-with-slider)
+> 
+> - - [1.6.5) GAMO2 DIVALLER](#gamo2-divaller)
+>
+> - - [1.6.6) Most generic DirectInput controllers (Windows)](#most-generic-directinput-controllers-windows)
+> 
+> - - [1.6.7) Any controller (Windows)](#any-controller-windows)
+> 
+> - - [1.6.8) All controllers (GNU/Linux)](#all-controllers-gnulinux)
+>
+> - - [1.6.9) Original arcade controller](#original-arcade-controller)
+> 
+> - - [1.6.10) Key bindings](#key-bindings)
+>
+> - [1.7) 3D models of characters are missing](#3d-models-of-characters-are-missing)
+>
+> - [1.8) The game is cropped or zoomed](#the-game-is-cropped-or-zoomed)
+>
+> - [1.9) Motions are too slow or too fast, or stutter](#motions-are-too-slow-or-too-fast-or-stutter)
+>
+> - - [1.9.1) Constant stuttering during gameplay](#constant-stuttering-during-gameplay)
+>
+> - [1.10) The game crashes immediately / white screen](#the-game-crashes-immediately--white-screen)
+>
+> - [1.11) Error 0801](#error-0801)
+>
+> - [1.12) No sound](#no-sound)
+>
+> - [1.13) Wrong colours](#wrong-colours)
+> 
+> [2) Configuration files](#configuration-files)
+> 
+> - [2.1) Mixing module (costume) parts with DivaWig (experimental)](#mixing-module-costume-parts-with-divawig-experimental)
+
+# Launching the game
+Run diva.exe. The file must not be patched.
+
+## High-DPI displays (Windows)
+**NOTE:** Starting from version 1.5 BETA 2, this is handled automatically, but you might have to do it manually in some cases.
+
+On high-DPI displays (display scaling > 100%), it is highly recommended to disable DPI scaling for diva.exe to pixellation.
+Right-click on diva.exe, select the "Compatibility" tab and click "Change high DPI settings"
+
+<img src="https://i.imgur.com/sIP2TkD.png" alt="" height="400">
+
+
+Check "Override high DPI scaling behaviour." and select "Application"
+
+<img src="https://i.imgur.com/4xdRlxJ.png" alt="" height="400">
+
+## Multiple GPUs / Laptops (NVIDIA Optimus)
+**NOTE:** Starting from version 1.5 BETA, this is handled automatically.
+
+On computers with more than one GPU (e.g. most laptops), you must run diva.exe the NVIDIA GPU. To set it as the default GPU for the game, open the NVIDIA Control Panel, go to "3D Settings", "Manage 3D settings", "Program Settings", click "Add"
+
+<img src="https://i.imgur.com/YQk3a7H.png" alt="" height="400">
+
+Click "Browse"
+
+<img src="https://i.imgur.com/Kt6Lz6W.png" alt="" height="400">
+
+Browse to the game folder and select "diva.exe"
+
+<img src="https://i.imgur.com/B9TKS1L.png" alt="" height="400">
+
+Select "High-performance NVIDIA processor"
+
+<img src="https://i.imgur.com/IflHdkR.png" alt="" height="400">
+
+Click "Apply"
+
+<!-- <img src="https://i.imgur.com/gbT8Prs.png" alt="" height="400"> -->
+
+## Movies / Game hanging when loading certain songs
+Some GPUs cannot decode the movies and the game hangs. If that's the case, make sure DivaMovie is enabled.
+
+NOTE:
+* On Windows 7, you can replace the WMV files with MP4 AVC ones (don't forget to edit [mdata\_]pv_db.txt afterwards) to get hardware decoding. Windows Vista cannot play MP4 AVC files.
+* DivaMovie only "supports" 1280x720 WMVs with no audio track and may not correctly work with some mods.
+* On GNU/Linux, and even on some Windows systems, no movies can be played (not even with DivaMovie) and they must be disabled:
+
+<img src="https://i.imgur.com/uFkM5pi.png" alt="" height="400">
+
+Or edit config.ini with Notepad++ or Wordpad (any native text editor is fine for GNU/Linux) and set No_Movies in the [Patches] section to 1.
+
+**ADVANCED USERS ONLY:** You might get WMVs to play on Windows 7 with hardware decoding by replacing the system DLLs with [these ones](https://cdn.discordapp.com/attachments/531655613969727501/609146259227541572/wmvdecod_6.1.7850.7z) (you might have to take ownership of the system DLLs).
+
+_Technical details:_ PDAFT uses DXVA to decode the video, then it's passed to OpenGL with the NV_DX_interop extension, which is not supported by Wine. We're looking for a workaround to get movies working on GNU/Linux.
+
+### Movie PVs crash / black screen
+Downgrade the NVIDIA driver to version 446 or lower, or upgrade it to version 460 or higher, whichever works for you. Either way, __do a clean install__ (reset the settings).   
+Drivers after 446, including 460+, can cause movies to randomly not load (causing black screens, black frames, green lighting, etc...). You can also try disabling DivaMovie (although it shouldn't help more than restarting the game).
+
+### Movies stutter
+Right click on diva.exe, select Properties, go to the Compatibility tab, and disable fullscreen optimizations.   
+If that doesn't fix it, try changing the display mode to Failsafe or Windowed.   
+If you still get stuttering, your computer is probably too slow. If you're using the original movie files (or custom 1280x720 WMVs), you can try enabling "Force software decoding" in DivaMovie, but that will increase the CPU utilization and might cause even more stuttering.
+
+### Movies are corrupted
+On AMD Navi GPUs, movies aren't rendered correctly. There is currently no fix nor workaround besides disabling movies.
+
+## Sound and recording issues
+By default, the game takes full control of the primary sound device. If you do not hear, or cannot record, any audio from the game, make sure to select the correct sound device, **especially if a DualShock 4 is connected**.
+
+## Known issues
+### FirewallAPI.dll error
+Windows 10 1909 (or more precisely, an update that was released nearly at the same time) introduced this "bug." Update to the latest build of PD Loader and remove dnsapi.dll (the one in the game folder) to get rid of it. Alternatively, just ignore it.
+
+### Continuous scrolling
+Reboot your computer.   
+Alternatively, edit keyconfig.ini with Notepad++ or Wordpad (or any native text editor for GNU/Linux) and comment out (with a '#') MENU_L and MENU_R. Note that you won't be able to use the D-pad in the menus anymore.
+
+### Noise on self shadows
+If you have a Turing (RTX 20xx, GTX 16xx) or later GPU, self shadows may look like this:
+![Screenshot by Dwaynekoya](https://cdn.discordapp.com/attachments/613450757227937792/656176404802699265/unknown.png)
+
+PD Loader includes a workaround (ShaderPatch). If the 
+
+Currently, PD Loader 2.5 supports Kepler/Pascal Turing/Ampere GPUs. On some systems (especially on GNU/Linux), you must select your GPU architecture manually.
+
+### Custom patches on Linux
+If no custom patches are detected, try downgrading Wine to version > 4.12 <= 6.0.
+
+### Other issues
+* ShaderPatch hasn't been tested on a large variety of systems and may cause issues on some. Try disabling it if the game crashes.
+* DivaMovie only supports 720p WMV movies when hardware decoding is not available, and is known to cause issues on some systems (so try disabling it if you're having issues with some PVs).
+* NVIDIA graphics drivers above 446 can cause issues with movies on newer versions of Windows 10.
+* Movies are not supported at all on GNU/Linux and must be disabled.
+* GPU autodetection is not supported on GNU/Linux, so the correct workaround must be manually selected and, on AMD GPU systems, Novidia must be forced and the proprietary amdgpu-pro driver must be installed.
+* dGPU switching is not supported on GNU/Linux (the Lutris installer is configured to work around this, at least on NVIDIA Optimus laptops).
+
+## Controllers
+TLAC supports the following controllers natively:
+* Keyboard
+* Mouse
+* DualShock 4 / DualSense
+* XInput (Xbox 360/One and XInput wrappers for most other controllers)
+* Generic DirectInput
+
+**NOTE:** If your controls are not responding, try launching the game in windowed or borderless mode.
+
+### DualShock 4 / DualSense
+Supported natively. On Windows, [DS4Windows](https://ryochan7.github.io/ds4windows-site/) is recommended for rumble and other features and may be necessary for 3rd-party controllers.
+
+### Sixaxis / DualShock 3 (Windows)
+You can use [ScpToolkit 1.6](https://github.com/nefarius/ScpToolkit/releases/tag/v1.6.238.16010) to emulate an XInput controller.
+
+### Joycons / Nintendo Switch Pro Controller (Windows)
+Use [BetterJoyForCemu](https://github.com/Davidobot/BetterJoyForCemu/releases) ([README](https://github.com/Davidobot/BetterJoyForCemu/blob/master/README.md)) or [ProconXInput](https://github.com/MTCKC/ProconXInput/releases) (Pro Controller only).
+
+### Official HORI PS4 FT Controller with Slider
+Works as a DualShock 4. For arcade mode slider support (currently in alpha), set `ps4_official_slider` and `slider_in_menus` in `keyconfig.ini` to `true`, and set `Hardware_Slider` in `config.ini` to `1`. You should also remove DS4 sticks from button bindings here (JVS_LEFT, JVS_RIGHT, MENU_L, MENU_R).
+
+### GAMO2 DIVALLER
+Works as a DualShock 4. A custom firmware created by Shink.Ryu is available for better support on Discord: https://discord.gg/cvBVGDZ   
+NOTE: Currently, the firmware updater requires Windows.
+
+### Most generic DirectInput controllers (Windows)
+Edit keyconfig.ini with Notepad++.   
+The button names you can use are commented in the file. If you don't see them, delete keyconfig.ini and run diva.exe to update the file.
+
+### Any controller (Windows)
+If nothing works, you can emulate keyboard input with [AntiMicro](https://github.com/AntiMicro/antimicro/releases).
+
+### All controllers (GNU/Linux)
+XInput is emulated via SDL2. Use [SDL2 Gamepad Tool](www.generalarcade.com/gamepadtool/) to generate an appropriate environment variable for your controller (or use [an existing one](https://github.com/gabomdq/SDL_GameControllerDB)) if necessary.
+
+### Original arcade controller
+Enable "Use Hardware Slider" in Options. If necessary, disable the Input Emulator and/or Slider Emulator components. If the game crashes, disable "XInput Rumble" in Options and/or disconnect all other controllers.
+
+### Key bindings
+See [Configuration files](#configuration-files).
+
+## Configuration files
+**IMPORTANT:** Do *not* edit any of the *.ini* configuration files with Notepad. Use [Notepad++](https://notepad-plus-plus.org/download) (or WordPad) with UTF-8 encoding instead, otherwise your game may crash. On GNU/Linux, all text editors (except Wine Notepad) should work.
+
+* Use **"plugins\components.ini"** to enable or disable TLAC components.
+* Use **"plugins\config.ini"** to enable or disable plugins loading along other useful settings.
+* Use **"plugins\keyconfig.ini"** to change your game keybindings.
+* Use **"plugins\playerdata.ini"** to change your playername and other player customization.
+
+Place any **.dva** plugin you want to use inside the **"plugins"** folder.
+
+Launch **"diva.exe"**.
+Use **"--launch"** argument to bypass the launcher and to be able to use other arguments.
+
+## 3D models of characters are missing
+You used the Lutris build on Windows or didn't follow the instructions, you silly old sausage!
+
+## The game is cropped or zoomed
+Re-enable the Scale Component (in PD Launcher → Components).   
+If it doesn't work, try [disabling DPI scaling](#high-dpi-displays-windows). Also, [verify your files](wiki/2%29+Installation#verification).
+
+## Motions are too slow or too fast, or stutter
+The game is designed to run constantly at 60 FPS. If you have a high-refresh-rate monitor or if your computer isn't fast enough, motions will not be interpolated and therefore will look too fast or too slow.   
+
+PD Loader includes a Frame Rate Manager component as a workaround, which is disabled by default because it can cause stuttering. It is possible to increase the FRM Motion Rate to reduce the stuttering a little bit if your CPU is powerful enough.
+
+### Constant stuttering during gameplay
+This is usually caused by Windows's DWM. To work around this, switch between the game and another window (Alt+Tab) until gameplay is smooth.
+
+## The game crashes immediately / white screen
+Please avoid skipping any steps.
+- Update PD Loader   
+- Clean-reinstall PD Loader (delete the plugins folder before reinstalling)   
+- [Verify your files](wiki/2%29+Installation#verification)   
+- Delete all mdata except the official M215, M220, M230, M240, M250, M260, M270   
+- ~~Disable rumble~~ (fixed)   
+- Disconnect all controllers and virtual input devices   
+- Close MSI Afterburner/RivaTuner (and/or similar programs) or set it to "Framebuffer" instead of "Viewport"
+- *(common)* Disable all COM ports (the game may mistake a COM device for the slider and crash) with Device Manager/setserial   
+- *(common)* Change the default audio device (if possible, use your NVIDIA graphics card's audio output; otherwise, use your motherboard's)   
+- *(common)* Disable all other audio devices/interfaces   
+- Disable all 3rd-party patches and plugins
+- Disable DivaSound and/or DivaMovie (temporarily)
+- Remove any Unicode/Chinese characters from the path (especially when using 3rd-party plugins such as DivaImGui)   
+- Make sure you have enough free space on the system and game drives   
+- Make sure the root, "ram", and "plugins" folders are writable   
+- Delete ram/osage_play_data   
+- Reboot (on Windows 8/8.1/10, select "Restart" **not** "Shut down")   
+- Delete the plugins folder and reinstall PD Loader, and make sure it's running on the NVIDIA/AMD GPU   
+- If you have edited any .ini file with Notepad, restore the original file
+- Undo any overclock you've applied
+- Make sure you have enough available RAM and free disk space (on both the system and the game drives)
+- Do a __clean__ install of the graphics driver ([NVIDIA 446](wiki/Archived%20NVIDIA%20drivers) recommended)
+- Do the above, but remove the old driver with [https://www.wagnardsoft.com/](DDU) in __safe mode__
+- Exclude the game folder from your antivirus (risky if you're using 3rd-party plugins/patches)
+- Use a Windows restore point (if the game worked before)
+
+## Error 0801
+The game is running in the background. To kill it on Windows, press Win+R and enter:
+> taskkill /f /im diva.exe
+
+On GNU/Linux, use Lutris to stop it. If you're not using Lutris, press Alt+F2 and try *one* of the following commands:
+> wine taskkill /f /im diva.exe   
+> wine taskmgr   # then kill diva.exe manually   
+> wineserver -k   # WARNING: this will close all Windows applications
+
+or kill diva.exe with System Monitor.
+
+## No sound
+- Make sure the default sound device is correct (especially after plugging in a DualShock 4)   
+- Enable the DivaSound plugin, or change its backend if it's already enabled   
+- If you're not using DivaSound, make sure "Stereo" is enabled in the Options tab (note that if this doesn't work, you will need to use DivaSound)
+
+## Wrong colours
+Disable Windows 10 HDR.
+
+## Mixing module (costume) parts with DivaWig (experimental)
+Modules can be mixed by enabling the DivaWig plugin and pressing the following keys in the game:  
+ 
+0: Update everything ("disable" DivaWig)   
+1: Hair   
+2: Head accessory   
+3: Face accessory   
+4: Face textures   
+5: Head   
+6: Chest accessory   
+7: Body   
+8: Back accessory   
+9: Nothing   
+
+For example, select a module, press 1, then select another module to use its hairstyle on the first one.   
+Note that DivaWig is currently unstable and disabled by default.
+
+-----
+[Previous](wiki/2%29+Installation) | [Next](wiki/4%29+Plugins)
