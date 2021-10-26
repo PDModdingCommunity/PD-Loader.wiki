@@ -1,4 +1,4 @@
-[Next](wiki/2%29+Installation)
+[Next](2%29+Installation)
 
 -----
 > [1) PD Loader](#pd-loader)
@@ -48,4 +48,4 @@ SOFTWARE.
 
 
 -----
-[Next](wiki/2%29+Installation)
+[Next](2%29+Installation)
