@@ -54,7 +54,8 @@ To install the MDATA (optional), copy each update to the "mdata" folder in the r
 Your game folder should look like this (if not, you did something wrong, such as using the source code):
 
 ![Folder structure](https://i.imgur.com/05dms6F.png)    
-Note that you may have **dinput8.dll** instead of **dnsapi.dll**. They're exactly the same file, but it's been renamed dinput8.dll on Windows 10 for compatibility.
+Note that you may have **dinput8.dll** instead of **dnsapi.dll**. They're exactly the same file, but it's been renamed dinput8.dll on Windows 10 for compatibility.   
+mdata/M271 is optional.
 
 Files required to make the MDATA available in the game are included¹ ("ram/databank/PvList\*" files).
 
@@ -208,7 +209,9 @@ Just double click verify_base_game.sfv and verify_mount_data.sfv.
 > 
 > LD_LIBRARY_PATH=.:$LD_LIBRARY_PATH ./quicksfv verify_mount_data.sfv
 
-Note that glut32.dll will fail if you replaced it with PD Loader's FreeGLUT, but that's fine.
+Note that glut32.dll will fail if you replaced it with PD Loader's FreeGLUT, but that's fine.   
+M270/info.txt might fail in some cases, but it should be fine as long as it exists.   
+M271 is optional and will fail if you don't have it.
 
 -----
 [Previous](1%29+About%2C+Licence) | [Next](3%29+Usage%2C+Modules+%28Costumes%29%2C+Troubleshooting)
