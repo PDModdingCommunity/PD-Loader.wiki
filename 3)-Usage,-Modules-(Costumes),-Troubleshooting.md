@@ -239,7 +239,7 @@ PD Loader includes a Frame Rate Manager component as a workaround, which is disa
 This is usually caused by Windows's DWM. To work around this, switch between the game and another window (Alt+Tab) until gameplay is smooth.
 
 ## The game crashes immediately / white screen
-Please avoid skipping any steps.
+Please avoid skipping any steps. Everything is possible, as trivial as anything may seem.
 - Update PD Loader   
 - Clean-reinstall PD Loader (delete the plugins folder before reinstalling)   
 - [Verify your files](2%29+Installation#verification)   
@@ -247,9 +247,9 @@ Please avoid skipping any steps.
 - ~~Disable rumble~~ (fixed)   
 - Disconnect all controllers and virtual input devices   
 - Close MSI Afterburner/RivaTuner (and/or similar programs) or set it to "Framebuffer" instead of "Viewport"
-- *(common)* Disable all COM ports (the game may mistake a COM device for the slider and crash) with Device Manager/setserial   
-- *(common)* Change the default audio device (if possible, use your NVIDIA graphics card's audio output; otherwise, use your motherboard's)   
-- *(common)* Disable all other audio devices/interfaces   
+- *(common, DON'T SKIP)* Disable all COM ports (the game may mistake a COM device for the slider and crash) with Device Manager/setserial   
+- *(common, DON'T SKIP)* Change the default audio device (if possible, use your NVIDIA graphics card's audio output; otherwise, use your motherboard's). Some audio devices/drivers crash the game, for unknown reasons   
+- *(common, DON'T SKIP)* Disable all other audio devices/interfaces   
 - Disable all 3rd-party patches and plugins
 - Disable DivaSound and/or DivaMovie (temporarily)
 - Remove any Unicode/Chinese characters from the path (especially when using 3rd-party plugins such as DivaImGui)   
