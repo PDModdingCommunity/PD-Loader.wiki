@@ -243,6 +243,7 @@ This is usually caused by Windows's DWM. To work around this, switch between the
 ### Game freezes briefly and desyncs
 Copy the game to the internal SSD and run it from there.
 If you need to save space, delete objset, osage_play_data, rob, skin_param, pv_param, and pv_expression.
+If it still desyncs a little bit, increase the buffer size and periods in DivaSound.
 
 ## The game crashes immediately / white screen
 Please avoid skipping any steps. Everything is possible, as trivial as anything may seem.
