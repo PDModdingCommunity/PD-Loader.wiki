@@ -176,6 +176,9 @@ Working 3.x build: [PD Loader](https://ci.appveyor.com/api/buildjobs/5kjb3cavl30
 11.1.1) If the launcher crashes, manually edit config.ini (e.g. with TextEdit) and change the following:
 
 ```ini
+[Graphics]
+Shader = 0
+...
 [Patches]
 ...
 No_Movies = 1
