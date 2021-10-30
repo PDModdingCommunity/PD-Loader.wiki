@@ -187,7 +187,7 @@ macoscompat.p = 1
 
 11.2) (optional) On PD Loader 2.5, use Skyth's No Osage Play Data patch. On PD Loader unstable/3+, disable osage play data (aka baked edit physics or extended data) in Options.    
 
-12) (optional) If audio is not always in sync, increase the buffer size in DivaSound's config
+12) (optional) If the game freezes and desyncs, copy it to the internal SSD. Delete objset, osage_play_data, pv_param, pv_expression, and skin_param, if you need to save space. Also, increase the buffer size and periods in DivaSound if it still desyncs.
 
 To start the game, just run **diva.exe** with Wine. Use ``WINEDEBUG=-all`` for the best performance.
 
