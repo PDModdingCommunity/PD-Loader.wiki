@@ -190,9 +190,9 @@ macoscompat.p = 1
 
 12) (optional) If the game freezes and desyncs, copy it to the internal SSD. Delete objset, osage_play_data, rob, pv_param, pv_expression, ibl, light_param, particle, and skin_param, if you need to save space. Also, increase the buffer size and periods in DivaSound if it still desyncs.
 
-To start the game, just run **diva.exe** with Wine. Use ``WINEDEBUG=-all`` for the best performance.
+To start the game, just run **diva.exe** with Wine. Use ``WINEESYNC=1 WINEDEBUG=-all`` for the best performance.
 
-> WINEDEBUG=-all wine diva.exe
+> WINEESYNC=1 WINEDEBUG=-all wine diva.exe
 
 # Verification
 Use [QuickSFV](https://www.quicksfv.org/index.html) or a similar program to verify your game and mount data.
