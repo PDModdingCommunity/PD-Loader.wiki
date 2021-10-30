@@ -59,6 +59,8 @@
 >
 > - - [1.9.1) Constant stuttering during gameplay](#constant-stuttering-during-gameplay)
 >
+> - - [1.9.2) Game freezes briefly and desyncs](#game-freezes-briefly-and-desyncs)
+>
 > - [1.10) The game crashes immediately / white screen](#the-game-crashes-immediately--white-screen)
 >
 > - [1.11) Error 0801](#error-0801)
@@ -237,6 +239,10 @@ PD Loader includes a Frame Rate Manager component as a workaround, which is disa
 
 ### Constant stuttering during gameplay
 This is usually caused by Windows's DWM. To work around this, switch between the game and another window (Alt+Tab) until gameplay is smooth.
+
+### Game freezes briefly and desyncs
+Copy the game to the internal SSD and run it from there.
+If you need to save space, delete objset, osage_play_data, rob, skin_param, pv_param, and pv_expression.
 
 ## The game crashes immediately / white screen
 Please avoid skipping any steps. Everything is possible, as trivial as anything may seem.
