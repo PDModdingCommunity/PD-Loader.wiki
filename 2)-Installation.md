@@ -182,6 +182,7 @@ No_Movies = 1
 ...
 [plugins]
 Launcher.dva = 0
+DivaImGui.dva = 1
 macoscompat.p = 1
 ```
 
