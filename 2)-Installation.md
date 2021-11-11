@@ -5,11 +5,9 @@
 > 
 > [2) Installation](#installation)
 > 
-> - [2.1) Additional installation steps (GNU/Linux) [deprecated]](#additional-installation-steps-gnulinux-deprecated)
-> 
-> - [2.2) Additional installation steps (GNU/Linux) [manual]](#additional-installation-steps-gnulinux-manual)
+> - [2.1) Additional installation steps (GNU/Linux)](#additional-installation-steps-gnulinux)
 >
-> - [2.3) Additional installation steps (macOS) [manual]](#additional-installation-steps-macos-manual)
+> - [2.2) Additional installation steps (macOS)](#additional-installation-steps-macos)
 > 
 > [3) Verification](#verification)
 >
@@ -63,20 +61,9 @@ Now [verify your game data](#verification), then see the next page for troublesh
 
 To start the game on Windows, just run **diva.exe**.
 
-¹ Created manually and converted with PD_Tool.
+¹ Created manually and converted with PD_Tool.   
 
-## Additional installation steps (GNU/Linux) [deprecated]
-⚠️ *This method is not supported anymore. If you use it, you'll get an outdated version of PD Loader (which you should manually update), and you'll still need to follow the instructions in the technical notes.*    
-
-4) Install [Lutris](https://lutris.net/downloads/)
-
-5) Open the [game page on Lutris](https://lutris.net/games/hatsune-miku-project-diva-arcade/)
-
-6) Select "Future Tone 7.10" (click "Show unpublished installers" if it doesn't show up)
-
-7) Follow the instructions in the technical notes of the installer
-
-## Additional installation steps (GNU/Linux) [manual]
+## Additional installation steps (GNU/Linux)
 Working 2.x build: 2.6.5a+   
 Working 3.x build: [PD Loader](https://ci.appveyor.com/api/buildjobs/5kjb3cavl30frnaw/artifacts/PD-Loader-Release-AppVeyor-ecf9b6229862d75eedc83c152679ba096953f2e8.zip), [DivaSound](https://cdn.discordapp.com/attachments/613450757227937792/895388022063910912/DivaSound_downgrade.7z)
 
@@ -127,7 +114,7 @@ To start the game, just run **diva.exe** with Wine.
 
 If the game crashes, set ``Launcher.dva=0`` in plugins/config.ini under ``[plugins]``.
 
-## Additional installation steps (macOS) [manual]
+## Additional installation steps (macOS)
 (this section is a draft and might contain mistakes)   
 
 Working 2.x build: 2.6.5a+   
