@@ -235,7 +235,8 @@ If it doesn't work, try [disabling DPI scaling](#high-dpi-displays-windows). Als
 ## Motions are too slow or too fast, or stutter
 The game is designed to run constantly at 60 FPS. If you have a high-refresh-rate monitor or if your computer isn't fast enough, motions will not be interpolated and therefore will look too fast or too slow.   
 
-PD Loader includes a Frame Rate Manager component as a workaround, which is disabled by default because it can cause stuttering. It is possible to increase the FRM Motion Rate to reduce the stuttering a little bit if your CPU is powerful enough.
+PD Loader includes a Frame Rate Manager component as a workaround, which is disabled by default because it can cause stuttering.
+If you enable it and your monitor's refresh rate is 60 Hz, it is recommended to set FRM motion rate to 60 to avoid issues such as fast blinking.
 
 ### Constant stuttering during gameplay
 This is usually caused by Windows's DWM. To work around this, switch between the game and another window (Alt+Tab) until gameplay is smooth.
