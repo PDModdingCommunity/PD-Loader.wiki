@@ -45,7 +45,7 @@
 
 **2)** (optional) Install the official MDATA. M215 to M271 are supported, custom MDATA folders are also supported
 
-**3)** (**REQUIRED** for some plugins, such as **DivaImGui stable**) __Remove__ any non-ASCII characters, such as __Chinese or Japanese characters__, in the __game path__
+**3)** (**REQUIRED** for QuickSFV and for some plugins, such as **DivaImGui stable**) __Remove__ any non-ASCII characters, such as __Chinese or Japanese characters__, in the __game path__
 
 To install the MDATA (optional), copy each update to the "mdata" folder in the root folder of the game (create it if it doesn't exist)
 
