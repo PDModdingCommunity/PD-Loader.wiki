@@ -43,7 +43,7 @@
 # Installation
 **1)** Extract everything to the root folder of the game (it is recommended to back up glut32.dll before replacing it)
 
-**2)** (optional) Install the official MDATA. M215 to M270 are supported, custom MDATA folders are also supported
+**2)** (optional) Install the official MDATA. M215 to M271 are supported, custom MDATA folders are also supported
 
 **3)** (**REQUIRED** for some plugins, such as **DivaImGui stable**) __Remove__ any non-ASCII characters, such as __Chinese or Japanese characters__, in the __game path__
 
