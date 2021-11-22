@@ -148,7 +148,7 @@ By default, the game takes full control of the primary sound device. If you do n
 Windows 10 1909 (or more precisely, an update that was released nearly at the same time) introduced this "bug." Update to the latest build of PD Loader and remove dnsapi.dll (the one in the game folder) to get rid of it. Alternatively, just ignore it.
 
 ### Continuous scrolling
-Reboot your computer.   
+Disconnect all controllers and reboot your computer.   
 Alternatively, edit keyconfig.ini with Notepad++ or Wordpad (or any native text editor for GNU/Linux) and comment out (with a '#') MENU_L and MENU_R. Note that you won't be able to use the D-pad in the menus anymore.
 
 ### Noise on self shadows
