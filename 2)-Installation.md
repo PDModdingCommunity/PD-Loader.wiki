@@ -23,7 +23,7 @@
 * NVIDIA GPU recommended (Fermi-based or newer required for 3D rendering) and [→ the latest driver](https://www.nvidia.com/download). If you get crashes or black screen in movie PVs, do a clean install or downgrade to [version 446](Archived+NVIDIA+drivers) instead (again, do a clean install).
     * However, if you have an Intel GPU (or a generic or old GPU that supports OpenGL ~2.1), check out [→ this tutorial](https://github.com/lybxlpsv/DivaImGui/wiki/AMD-and-Intel-Guide) but use [→ this version of DivaImGui](https://cdn.discordapp.com/attachments/613450757227937792/844645266204393482/release_x64.zip)
     * Or if you have an AMD GPU, you can make use of the unofficial [AMD compatibility](AMD+Compatibility)
-* Windows Vista SP2¹/7 SP1/8.x/10/11 (64-bit), GNU/Linux (64-bit), macOS 10.14 Mojave²
+* Windows Vista SP2¹/7 SP1/8.x/10/11 (64-bit), GNU/Linux (64-bit), macOS 10.14 Mojave or newer²
 * Your own dump of PDAFT version "7.10" without any modifications
 * Your own dump of the official MDATA (optional)
 * If you're on Windows 10 or lower:
@@ -39,7 +39,7 @@
 
 ¹ Windows Vista support is experimental and currently requires [mfplat.dll (64-bit) from Windows 7](https://cdn.discordapp.com/attachments/531655613969727501/609146259227541572/wmvdecod_6.1.7850.7z) in the game folder, and PD Loader unstable.
 
-² macOS support is experimental and currently only been tested on Apple M1 with macOS 11 Big Sur, and on an Intel-based Mac with macOS 10.14 Mojave, 10.15 Catalina, and 11.6 Big Sur. There may be significant differences on macOS 10.13 High Sierra and earlier.
+² macOS support is experimental and currently only been tested on Apple M1 with macOS 11 Big Sur and 12 Monterey, and on an Intel-based Mac with macOS 10.14 Mojave, 10.15 Catalina, and 11.6 Big Sur. There may be significant differences on macOS 10.13 High Sierra and earlier.
 # Installation
 **1)** Extract everything to the root folder of the game (it is recommended to back up glut32.dll before replacing it)
 
