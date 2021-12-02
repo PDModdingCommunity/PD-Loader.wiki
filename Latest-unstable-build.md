@@ -1,3 +1,1 @@
-To get the latest unstable build, go here: [2%29+Installation#system-requirements](2%29+Installation#system-requirements)
-
-Make sure to meet all the requirements, then click "latest unstable build" and follow the instructions.
+Use [this](https://ci.appveyor.com/api/buildjobs/g0biwav8v23i0uek/artifacts/PD-Loader-Release-AppVeyor-ecf9b6229862d75eedc83c152679ba096953f2e8.zip) build if you need language support.
