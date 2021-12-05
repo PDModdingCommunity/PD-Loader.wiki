@@ -65,7 +65,7 @@ To start the game on Windows, just run **diva.exe**.
 ¹ Created manually and converted with PD_Tool.   
 
 ## Additional installation steps (GNU/Linux)
-Working 2.x build: 2.6.5a+   
+Working 2.x build: [2.6.5a+](https://github.com/PDModdingCommunity/PD-Loader/releases)   
 Working 3.x build: [PD Loader](https://ci.appveyor.com/api/buildjobs/5kjb3cavl30frnaw/artifacts/PD-Loader-Release-AppVeyor-ecf9b6229862d75eedc83c152679ba096953f2e8.zip), [DivaSound](https://cdn.discordapp.com/attachments/613450757227937792/895388022063910912/DivaSound_downgrade.7z)
 
 4) Install [winehq-devel or winehq-stable](https://wiki.winehq.org/Download). Versions 4.12-5.0 work fine. Versions 5.8-6.5 (and maybe even newer) may be affected by a [bug](https://bugs.winehq.org/show_bug.cgi?id=49897) that prevents .NET Framework from installing. However, that should be fixed in the latest devel version.
@@ -118,7 +118,7 @@ If the game crashes, set ``Launcher.dva=0`` in plugins/config.ini under ``[plugi
 ## Additional installation steps (macOS)
 (this section is a draft and might contain mistakes)   
 
-Working 2.x build: 2.6.5a+   
+Working 2.x build: [2.6.5a+](https://github.com/PDModdingCommunity/PD-Loader/releases)   
 Working 3.x build: [PD Loader](https://ci.appveyor.com/api/buildjobs/5kjb3cavl30frnaw/artifacts/PD-Loader-Release-AppVeyor-ecf9b6229862d75eedc83c152679ba096953f2e8.zip), [DivaSound](https://cdn.discordapp.com/attachments/613450757227937792/895388022063910912/DivaSound_downgrade.7z)
 
 4) Open a terminal window and install [Homebrew](https://brew.sh/)
