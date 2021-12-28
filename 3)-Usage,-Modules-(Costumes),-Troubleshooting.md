@@ -184,7 +184,7 @@ TLAC supports the following controllers natively:
 Supported natively. On Windows, [DS4Windows](https://ryochan7.github.io/ds4windows-site/) is recommended for rumble and other features and may be necessary for 3rd-party controllers.
 
 ### Sixaxis / DualShock 3 (Windows)
-You can use [DsHidMini](https://github.com/ViGEm/DsHidMini) (formerly [ScpToolkit 1.6](https://github.com/nefarius/ScpToolkit/releases/tag/v1.6.238.16010)) to emulate an XInput controller.
+You can use [DsHidMini](https://github.com/ViGEm/DsHidMini/releases) (formerly [ScpToolkit 1.6](https://github.com/nefarius/ScpToolkit/releases/tag/v1.6.238.16010)) to emulate an XInput controller.
 
 ### Joycons / Nintendo Switch Pro Controller (Windows)
 Use [BetterJoyForCemu](https://github.com/Davidobot/BetterJoyForCemu/releases) ([README](https://github.com/Davidobot/BetterJoyForCemu/blob/master/README.md)) or [ProconXInput](https://github.com/MTCKC/ProconXInput/releases) (Pro Controller only).
