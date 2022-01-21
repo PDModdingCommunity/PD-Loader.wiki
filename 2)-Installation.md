@@ -178,7 +178,7 @@ DivaImGui.dva = 1
 macoscompat.p = 1
 ```
 
-11.2) (optional) On PD Loader 2.5, use [Skyth's No Osage Play Data patch](https://drive.google.com/file/d/1SENXdjCN-2rSqJI8Q_NJewY8Hu-ZR8-W/view?usp=sharing) patch. On PD Loader unstable/3+, disable osage play data (aka baked edit physics or extended data) in Options.    
+11.2) (optional) On PD Loader 2.5, use [Skyth's No Osage Play Data patch](https://drive.google.com/file/d/1SENXdjCN-2rSqJI8Q_NJewY8Hu-ZR8-W/view?usp=sharing). On PD Loader unstable/3+, disable osage play data (aka baked edit physics or extended data) in Options.    
 
 12) (optional) If the game freezes and desyncs, copy it to the internal SSD. Delete objset, osage_play_data, rob, pv_param, pv_expression, ibl, light_param, particle, and skin_param, if you need to save space. Also, increase the buffer size and periods in DivaSound if it still desyncs.
 
