@@ -21,7 +21,7 @@
 * 64-bit CPU (x86_64)
 * 2 GB of RAM
 * NVIDIA GPU recommended (Fermi-based or newer required for 3D rendering) and [→ the latest driver](https://www.nvidia.com/download). If you get crashes or black screen in movie PVs, do a clean install or downgrade to [version 446](Archived+NVIDIA+drivers) instead (again, do a clean install).
-    * However, if you have an Intel GPU (or a generic or old GPU that supports OpenGL ~2.1), check out [→ this tutorial](https://github.com/lybxlpsv/DivaImGui/wiki/AMD-and-Intel-Guide) but use [→ this version of DivaImGui](https://cdn.discordapp.com/attachments/613450757227937792/844645266204393482/release_x64.zip)   
+    * However, if you have an Intel GPU (or a generic or old GPU that supports OpenGL ~2.1, including Apple M1), check out [→ this tutorial](https://github.com/lybxlpsv/DivaImGui/wiki/AMD-and-Intel-Guide) but use [→ this version of DivaImGui](https://cdn.discordapp.com/attachments/613450757227937792/844645266204393482/release_x64.zip), or keep reading for Mac instructions   
     **DO NOT USE USE VERSION 0.0.5 OR EARLIER FROM ITS GITHUB PAGE**, as it is known to cause visual artefacts
     * Or if you have an AMD GPU, you can make use of the unofficial AMD compatibility included in PD Loader 2.5 and newer (Novidia)
 * Windows Vista SP2¹/7 SP1/8.x/10/11 (64-bit), GNU/Linux (64-bit), macOS 10.14 Mojave or newer²
@@ -173,6 +173,7 @@ No_Movies = 1
 ...
 [plugins]
 Launcher.dva = 0
+Novidia.dva = 0
 DivaImGui.dva = 1
 macoscompat.p = 1
 ```
