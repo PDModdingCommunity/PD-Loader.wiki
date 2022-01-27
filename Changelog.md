@@ -46,9 +46,9 @@
 * macOS resource forks are now ignored and not mistaken for plugins and patches
 * Fixed the 3 per-PV checkboxes in PlayerData in the Launcher
 * DivaMovie is now enabled by default, but automatically disables itself when unnecessary (to prevent black frames/backgrounds when playing movie/hybrid PVs) unless "Force Hybrid Decoding" is checked
-*r2: Updated mount data verification file
-*r3: Launcher PlayerData skin spinbox hotfix
-*r4: Changed Notabug references to GitHub
+* r2: Updated mount data verification file
+* r3: Launcher PlayerData skin spinbox hotfix
+* r4: Changed Notabug references to GitHub
 
 
 
