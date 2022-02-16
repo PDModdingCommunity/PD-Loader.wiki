@@ -169,6 +169,7 @@ If no custom patches are detected, try downgrading Wine to version > 4.12 <= 6.0
 * Movies are not supported at all on GNU/Linux and must be disabled.
 * GPU autodetection is not supported on GNU/Linux, so the correct workaround must be manually selected and, on AMD GPU systems, Novidia must be forced and the proprietary amdgpu-pro driver must be installed.
 * dGPU switching is not supported on GNU/Linux (the Lutris installer is configured to work around this, at least on NVIDIA Optimus laptops).
+* If using both NVIDIA and AMD, disable Novidia (otherwise, characters may disappear).
 
 ## Controllers
 TLAC supports the following controllers natively:
