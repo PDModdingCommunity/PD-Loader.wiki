@@ -57,11 +57,11 @@
 >
 > - [1.9) Motions are too slow or too fast, or stutter](#motions-are-too-slow-or-too-fast-or-stutter)
 >
-> - [1.9.1) Lower performance than expected on NVIDIA](#lower-performance-than-expected-on-nvidia)
->
 > - - [1.9.1) Constant stuttering during gameplay](#constant-stuttering-during-gameplay)
 >
 > - - [1.9.2) Game freezes briefly and desyncs](#game-freezes-briefly-and-desyncs)
+>
+> - - [1.9.3) Lower performance than expected on NVIDIA](#lower-performance-than-expected-on-nvidia)
 >
 > - [1.10) The game crashes immediately / white screen](#the-game-crashes-immediately--white-screen)
 >
