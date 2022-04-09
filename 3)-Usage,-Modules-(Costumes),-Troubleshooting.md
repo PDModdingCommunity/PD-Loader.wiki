@@ -57,6 +57,8 @@
 >
 > - [1.9) Motions are too slow or too fast, or stutter](#motions-are-too-slow-or-too-fast-or-stutter)
 >
+> - [1.9.1) Lower performance than expected on NVIDIA](#lower-performance-than-expected-on-nvidia)
+>
 > - - [1.9.1) Constant stuttering during gameplay](#constant-stuttering-during-gameplay)
 >
 > - - [1.9.2) Game freezes briefly and desyncs](#game-freezes-briefly-and-desyncs)
@@ -142,21 +144,17 @@ On AMD Navi GPUs, movies aren't rendered correctly. There is currently no fix no
 
 ## Sound and recording issues
 By default, the game takes full control of the primary sound device. If you do not hear, or cannot record, any audio from the game, make sure to select the correct sound device, **especially if a DualShock 4 is connected**.
+To take screenshots, use Win+Alt+PrintScr (or GeForce Experience) on Windows.
 
 ## Known issues
-### FirewallAPI.dll error
-Windows 10 1909 (or more precisely, an update that was released nearly at the same time) introduced this "bug." Update to the latest build of PD Loader and remove dnsapi.dll (the one in the game folder) to get rid of it. Alternatively, just ignore it.
+### Wrong GPU detected in the launcher
+Turing GPUs may be detected as Ampere according to the launcher. It's actually just the text, the actual detection is most likely correct.
 
 ### Continuous scrolling
 Disconnect all controllers and reboot your computer.   
 Alternatively, edit keyconfig.ini with Notepad++ or Wordpad (or any native text editor for GNU/Linux) and comment out (with a '#') MENU_L and MENU_R. Note that you won't be able to use the D-pad in the menus anymore.
 
 ### Noise on self shadows
-If you have a Turing (RTX 20xx, GTX 16xx) or later GPU, self shadows may look like this:
-![Screenshot by Dwaynekoya](https://cdn.discordapp.com/attachments/613450757227937792/656176404802699265/unknown.png)
-
-PD Loader includes a workaround (ShaderPatch). If the 
-
 Currently, PD Loader 2.5 supports Kepler/Pascal Turing/Ampere GPUs. On some systems (especially on GNU/Linux), you must select your GPU architecture manually.
 
 ### Custom patches on Linux
@@ -238,6 +236,9 @@ The game is designed to run constantly at 60 FPS. If you have a high-refresh-rat
 
 PD Loader includes a Frame Rate Manager component as a workaround, which is disabled by default because it can cause stuttering.
 If you enable it and your monitor's refresh rate is 60 Hz, it is recommended to set FRM motion rate to 60 to avoid issues such as fast blinking.
+
+### Lower performance than expected on NVIDIA
+Disable Threaded Optimization for diva.exe in the NVIDIA Control Panel.
 
 ### Constant stuttering during gameplay
 This is usually caused by Windows's DWM. To work around this, switch between the game and another window (Alt+Tab) until gameplay is smooth.
