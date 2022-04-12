@@ -196,8 +196,9 @@ Works as a DualShock 4. A custom firmware created by Shink.Ryu is available for 
 NOTE: Currently, the firmware updater requires Windows.
 
 ### Most generic DirectInput controllers (Windows)
-Edit keyconfig.ini with Notepad++.   
-The button names you can use are commented in the file. If you don't see them, delete keyconfig.ini and run diva.exe to update the file.
+Edit keyconfig.ini with Notepad++.  
+Replace the VID and the PID with your controller's.
+The button names you can use are commented in the file, they start with "GU_". If you don't see them, delete keyconfig.ini and run diva.exe to update the file.
 
 ### Any controller (Windows)
 If nothing works, you can emulate keyboard input with [AntiMicro](https://github.com/AntiMicro/antimicro/releases).
