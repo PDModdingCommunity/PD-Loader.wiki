@@ -173,6 +173,7 @@ Possibly caused by the ini library. A fix is planned. As a workaround, delete th
 * GPU autodetection is not supported on GNU/Linux, so the correct workaround must be manually selected and, on AMD GPU systems, Novidia must be forced and the proprietary amdgpu-pro driver must be installed.
 * dGPU switching is not supported on GNU/Linux (the Lutris installer is configured to work around this, at least on NVIDIA Optimus laptops).
 * If using both NVIDIA and AMD, disable Novidia (otherwise, characters may disappear).
+* Launcher reports Turing instead of Ampere, even though the GPU is detected correctly.
 
 ## Controllers
 TLAC supports the following controllers natively:
