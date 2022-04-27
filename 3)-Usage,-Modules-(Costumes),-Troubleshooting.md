@@ -27,7 +27,9 @@
 > 
 > - - [1.5.4) Custom patches on Linux](#custom-patches-on-linux)
 > 
-> - - [1.5.5) Other issues](#other-issues)
+> - - [1.5.5) Settings not saved or loaded](#settings-not-saved-or-loaded)
+>
+> - - [1.5.6) Other issues](#other-issues)
 >
 > - [1.6) Controllers](#controllers)
 > 
@@ -159,6 +161,9 @@ Currently, PD Loader 2.5 supports Kepler/Pascal Turing/Ampere GPUs. On some syst
 
 ### Custom patches on Linux
 If no custom patches are detected, try downgrading Wine to version > 4.12 <= 6.0.
+
+### Settings not saved or loaded
+Possibly caused by the ini library. A fix is planned. As a workaround, delete the ini file.
 
 ### Other issues
 * ShaderPatch hasn't been tested on a large variety of systems and may cause issues on some. Try disabling it if the game crashes.
