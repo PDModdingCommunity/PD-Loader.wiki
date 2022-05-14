@@ -1,0 +1,5 @@
+These builds may add new features and fix some bugs but have not been thoroughly tested.
+https://ci.appveyor.com/project/nastys/pd-loader/build/artifacts
+
+Most people should use the stable releases instead.
+https://github.com/PDModdingCommunity/PD-Loader/releases
