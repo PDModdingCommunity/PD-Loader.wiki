@@ -273,6 +273,7 @@ Please avoid skipping any steps. Everything is possible, as trivial as anything 
 - Remove any Unicode/Chinese characters from the path (especially when using 3rd-party plugins such as DivaImGui)   
 - Make sure you have enough free space on the system and game drives   
 - Make sure the root, "ram", and "plugins" folders are writable   
+- Move the game to another drive with/without a different file system
 - Delete ram/osage_play_data   
 - Reboot (on Windows 8/8.1/10/11, select "Restart" **not** "Shut down")   
 - Delete the plugins folder and reinstall PD Loader, and make sure it's running on the NVIDIA/AMD GPU   
