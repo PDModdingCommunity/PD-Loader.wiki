@@ -276,7 +276,7 @@ Please avoid skipping any steps. Everything is possible, as trivial as anything 
 - Move the game to another drive with/without a different file system if not on the system drive    
 - Delete ram/osage_play_data   
 - Reboot (on Windows 8/8.1/10/11, select "Restart" **not** "Shut down")   
-- Delete the plugins folder and reinstall PD Loader, and make sure it's running on the NVIDIA/AMD GPU   
+- Make sure it's running on the NVIDIA/(AMD+Novidia) GPU   
 - If you have edited any .ini file with Notepad, restore the original file
 - Undo any overclock you've applied
 - Make sure you have enough available RAM and free disk space (on both the system and the game drives)
