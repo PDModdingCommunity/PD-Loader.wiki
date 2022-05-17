@@ -268,7 +268,8 @@ Please avoid skipping any steps. Everything is possible, as trivial as anything 
 - *(common, DON'T SKIP)* Change the default audio device (if possible, use your NVIDIA graphics card's audio output; otherwise, use your motherboard's). Some audio devices/drivers crash the game, for unknown reasons   
 - *(common, DON'T SKIP)* Disable all other audio devices/interfaces   
 - Disable all 3rd-party patches and plugins
-- Disable DivaSound and/or DivaMovie (temporarily)
+- Disable DivaSound and/or DivaMovie and/or ShaderPatch (temporarily)
+- Disable Novidia (unless you're running the game on AMD graphics)
 - Remove any Unicode/Chinese characters from the path (especially when using 3rd-party plugins such as DivaImGui)   
 - Make sure you have enough free space on the system and game drives   
 - Make sure the root, "ram", and "plugins" folders are writable   
