@@ -265,7 +265,7 @@ Please avoid skipping any steps. Everything is possible, as trivial as anything 
 - Disconnect all controllers and virtual input devices   
 - Close MSI Afterburner/RivaTuner (and/or similar programs) or set it to "Framebuffer" instead of "Viewport"
 - *(common, DON'T SKIP)* Disable all COM ports (the game may mistake a COM device for the slider and crash) with Device Manager/setserial   
-- *(common, DON'T SKIP)* Change the default audio device (if possible, use your NVIDIA graphics card's audio output; otherwise, use your motherboard's). Some audio devices/drivers crash the game, for unknown reasons   
+- *(common, DON'T SKIP)* Change the default audio device (if possible, use your NVIDIA graphics card's audio output; otherwise, use your motherboard's). Some audio devices/drivers (especially Focusrite) crash the game, for unknown reasons   
 - *(common, DON'T SKIP)* Disable all other audio devices/interfaces   
 - Disable all 3rd-party patches and plugins
 - Disable DivaSound and/or DivaMovie and/or ShaderPatch (temporarily)
