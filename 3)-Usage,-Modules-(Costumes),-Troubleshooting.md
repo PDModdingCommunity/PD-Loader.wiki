@@ -269,11 +269,11 @@ Please avoid skipping any steps. Everything is possible, as trivial as anything 
 - *(common, DON'T SKIP)* Disable all other audio devices/interfaces   
 - Disable all 3rd-party patches and plugins
 - Disable DivaSound and/or DivaMovie and/or ShaderPatch (temporarily)
-- Disable Novidia (unless you're running the game on AMD graphics)
+- Disable Novidia (unless you're running the game on AMD graphics)    
 - Remove any Unicode/Chinese characters from the path (especially when using 3rd-party plugins such as DivaImGui)   
 - Make sure you have enough free space on the system and game drives   
 - Make sure the root, "ram", and "plugins" folders are writable   
-- Move the game to another drive with/without a different file system
+- Move the game to another drive with/without a different file system if not on the system drive    
 - Delete ram/osage_play_data   
 - Reboot (on Windows 8/8.1/10/11, select "Restart" **not** "Shut down")   
 - Delete the plugins folder and reinstall PD Loader, and make sure it's running on the NVIDIA/AMD GPU   
