@@ -9,7 +9,7 @@
 >
 > - [2.2) Additional installation steps (macOS)](#additional-installation-steps-macos)
 >
-> - [2.3) Additional installation steps (SteamOS 3.0/Steam Deck)](#additional-installation-steps-steamos30-steam-deck)
+> - [2.3) Additional installation steps (SteamOS 3.0/Steam Deck)](#additional-installation-steps-steamos-30steam-deck)
 > 
 > [3) Verification](#verification)
 >
