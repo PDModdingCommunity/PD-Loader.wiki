@@ -8,6 +8,8 @@
 > - [2.1) Additional installation steps (GNU/Linux)](#additional-installation-steps-gnulinux)
 >
 > - [2.2) Additional installation steps (macOS)](#additional-installation-steps-macos)
+>
+> - [2.3) Additional installation steps (SteamOS 3.0/Steam Deck)](#additional-installation-steps-steamos30-steam-deck)
 > 
 > [3) Verification](#verification)
 >
@@ -185,6 +187,9 @@ macoscompat.p = 1
 To start the game, just run **diva.exe** with Wine. Use ``WINEESYNC=1 WINEDEBUG=-all`` for the best performance.
 
 > WINEESYNC=1 WINEDEBUG=-all wine diva.exe
+
+## Additional installation steps (SteamOS 3.0/Steam Deck)
+Check out [this guide](https://github.com/kobacat/Project-Diva-AFT-Steam-Deck/blob/main/guide.md).
 
 # Verification
 Use [QuickSFV](https://www.quicksfv.org/index.html) or a similar program to verify your game and mount data.
