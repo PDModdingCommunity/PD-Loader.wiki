@@ -189,7 +189,7 @@ To start the game, just run **diva.exe** with Wine. Use ``WINEESYNC=1 WINEDEBUG=
 > WINEESYNC=1 WINEDEBUG=-all wine diva.exe
 
 ## Additional installation steps (SteamOS 3.0/Steam Deck)
-Check out [this guide](https://github.com/kobacat/Project-Diva-AFT-Steam-Deck/blob/main/guide.md).
+Check out [this guide](https://github.com/kobacat/Project-Diva-AFT-Steam-Deck).
 
 # Verification
 Use [QuickSFV](https://www.quicksfv.org/index.html) or a similar program to verify your game and mount data.
