@@ -257,16 +257,15 @@ If it still desyncs a little bit, increase the buffer size and periods in DivaSo
 
 ## The game crashes immediately / white screen
 Please avoid skipping any steps. Everything is possible, as trivial as anything may seem.
+- *(common for **FREEZES AT THE LOADING SCREEN**, DON'T SKIP)* Disable all COM ports (the game may mistake a COM device for the slider and crash) with Device Manager/setserial   
+- *(common for **CRASHES**, DON'T SKIP)* Change the default audio device (if possible, use your NVIDIA graphics card's audio output; otherwise, use your motherboard's). Some audio devices/drivers (especially Focusrite) crash the game, for unknown reasons   
+- *(common, DON'T SKIP)* Disable all other audio devices/interfaces   
 - Update PD Loader   
 - Clean-reinstall PD Loader (delete the plugins folder before reinstalling)   
 - [Verify your files](2%29+Installation#verification)   
 - Delete all mdata except the official M215, M220, M230, M240, M250, M260, M270, M271   
-- ~~Disable rumble~~ (fixed)   
-- Disconnect all controllers and virtual input devices   
 - Close MSI Afterburner/RivaTuner (and/or similar programs) or set it to "Framebuffer" instead of "Viewport"
-- *(common, DON'T SKIP)* Disable all COM ports (the game may mistake a COM device for the slider and crash) with Device Manager/setserial   
-- *(common, DON'T SKIP)* Change the default audio device (if possible, use your NVIDIA graphics card's audio output; otherwise, use your motherboard's). Some audio devices/drivers (especially Focusrite) crash the game, for unknown reasons   
-- *(common, DON'T SKIP)* Disable all other audio devices/interfaces   
+- Disconnect all controllers and virtual input devices   
 - Uninstall the Focusrite/other audio interface drivers temporarily    
 - Disable all 3rd-party patches and plugins
 - Disable DivaSound and/or DivaMovie and/or ShaderPatch (temporarily)
