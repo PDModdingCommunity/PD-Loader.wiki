@@ -1,4 +1,5 @@
-PD Loader 2.5 and later versions have Novidia (AMD compatibility plugin) already installed so just make sure it's enabled. (for older versions an "AMDPack" download is required to play on AMD GPUs)
+PD Loader 2.5 and later versions have Novidia (AMD compatibility plugin) already installed so just make sure it's enabled.    
+For **custom shaders**, you need to generate a vcdiff file with [this tool](https://github.com/somewhatlurker/aft-shader-patcher).
 
 2D and 3D graphics are fully working (with some very minor compromises that you probably won't even notice) *except for movies on Navi GPUs, which appear scrambled*.  
 Performance suffers on some songs (especially those with 3+ characters on screen and on weaker GPUs), but is for the most part playable.
