@@ -207,7 +207,7 @@ Replace the VID and the PID with your controller's.
 The button names you can use are commented in the file, they start with "GU_". If you don't see them, delete keyconfig.ini and run diva.exe to update the file.
 
 ### Any controller (Windows)
-If nothing works, you can emulate keyboard input with [AntiMicro](https://github.com/AntiMicro/antimicro/releases).
+If nothing works, you can emulate keyboard input with [AntiMicroX](https://github.com/AntiMicroX/antimicrox/releases).
 
 ### All controllers (GNU/Linux)
 XInput is emulated via SDL2. Use [SDL2 Gamepad Tool](www.generalarcade.com/gamepadtool/) to generate an appropriate environment variable for your controller (or use [an existing one](https://github.com/gabomdq/SDL_GameControllerDB)) if necessary.
