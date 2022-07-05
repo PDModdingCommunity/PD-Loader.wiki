@@ -76,7 +76,8 @@ Working 3.x build: [PD Loader](https://ci.appveyor.com/api/buildjobs/5kjb3cavl30
 
 > winetricks --force dotnet48
 
-**NOTE: If you *don't* install .NET Framework 4.5 or newer, you have to remove plugins/Launcher.dva.**
+**NOTE FOR LUTRIS USERS:** You may need to add ``DOTNET_ROOT`` (with an empty value) to the environment variables for the launcher to work.   
+**NOTE:** If you *don't* install .NET Framework 4.5 or newer, you have to remove plugins/Launcher.dva.
 
 5.1) Manually download and install [Visual C++ Redistributable for Visual Studio 2019</u>](https://support.microsoft.com/en-us/help/2977003/the-latest-supported-visual-c-downloads) (install both the 32-bit and the 64-bit versions)
 
