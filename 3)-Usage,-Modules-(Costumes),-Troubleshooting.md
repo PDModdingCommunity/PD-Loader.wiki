@@ -260,7 +260,7 @@ Please avoid skipping any steps. Everything is possible, as trivial as anything 
 - *(common for **FREEZES AT THE LOADING SCREEN**, DON'T SKIP)* Disable all COM ports (the game may mistake a COM device for the slider and crash) with Device Manager/setserial   
 - *(common for **CRASHES**, DON'T SKIP)* Change the default audio device (if possible, use your NVIDIA graphics card's audio output; otherwise, use your motherboard's). Some audio devices/drivers (especially Focusrite) crash the game, for unknown reasons   
 - *(common, DON'T SKIP)* Disable all other audio devices/interfaces   
-- If you have an *AMD* GPU and you're on Windows, make sure your AMD graphics driver is version 22.6.1 **or earlier** (22.7.1+ is not supported)
+- If you have an **AMD** GPU and you're on Windows, make sure your AMD graphics driver is version 22.6.1 **or earlier** (22.7.1+ is not supported)
 - Update PD Loader   
 - Clean-reinstall PD Loader (delete the plugins folder before reinstalling)   
 - [Verify your files](2%29+Installation#verification)   
