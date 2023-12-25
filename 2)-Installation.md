@@ -26,6 +26,7 @@
     * However, if you have an Intel GPU (or a generic or old GPU that supports OpenGL ~2.1, including Apple M1), check out [→ this tutorial](https://github.com/lybxlpsv/DivaImGui/wiki/AMD-and-Intel-Guide) **BUT** use [→ this version of DivaImGui](https://cdn.discordapp.com/attachments/613450757227937792/844645266204393482/release_x64.zip), or keep reading for Mac instructions   
     **DO NOT USE USE VERSION 0.0.5 OR EARLIER FROM ITS GITHUB PAGE**, as it is known to cause visual artefacts
     * Or if you have an AMD GPU, you can make use of the unofficial AMD compatibility included in PD Loader 2.5 and newer (Novidia). **On Windows, AMD drivers newer than 22.6.1 are not supported.**
+    * **EXPERIMENTAL** If you have an AMD GPU on drivers newer than 22.6.1, or an Intel GPU, etc... try korenkonder's [DivaGL](https://github.com/korenkonder/DivaGL/releases) (experimental, may not work properly; needs testing)
 * Windows Vista SP2¹/7 SP1/8.x/10/11 (64-bit), GNU/Linux (64-bit), macOS 10.14 Mojave or newer²
 * Your own dump of PDAFT version "7.10" without any modifications
 * Your own dump of the official MDATA (optional)
