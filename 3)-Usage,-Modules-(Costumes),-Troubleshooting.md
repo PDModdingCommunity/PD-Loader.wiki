@@ -287,6 +287,7 @@ Please avoid skipping any steps. Everything is possible, as trivial as anything 
 - Do the above, but remove the old driver with [https://www.wagnardsoft.com/](DDU) in __safe mode__
 - Exclude the game folder from your antivirus (risky if you're using 3rd-party plugins/patches)
 - Use a Windows restore point (if the game worked before)
+- BitDefender AV seems to not like PD Loader, sometimes even if you add an exception
 
 ## Error 0801
 The game is running in the background. To kill it on Windows, press Win+R and enter:
