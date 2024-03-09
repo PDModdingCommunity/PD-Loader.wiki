@@ -261,6 +261,7 @@ Please avoid skipping any steps. Everything is possible, as trivial as anything 
 - *(common for **CRASHES**, DON'T SKIP)* Change the default audio device (if possible, use your NVIDIA graphics card's audio output; otherwise, use your motherboard's). Some audio devices/drivers (especially Focusrite) crash the game, for unknown reasons   
 - *(common, DON'T SKIP)* Disable all other audio devices/interfaces   
 - If you have an **AMD** GPU and you're on **Windows**, make sure your AMD graphics driver is version **22.6.1 or earlier** (22.7.1+ is not supported – [DivaGL](https://github.com/korenkonder/DivaGL/releases) may or may not work as a workaround)
+- If you do use DivaGL, make sure you have the original glut32.dll from the game (see "Verify your files")
 - If you have an **AMD** GPU and you're on **Linux**, make sure to run the game with amdgpu-pro (using ``progl`` or ``LD_PRELOAD="/opt/amdgpu-pro/lib64/libGL.so.1.2"`` or similar)
 - Update PD Loader   
 - Clean-reinstall PD Loader (delete the plugins folder before reinstalling)   
