@@ -45,7 +45,7 @@
 
 ² macOS support is experimental and currently only been tested on Apple M1 with macOS 11 Big Sur and 12 Monterey, and on an Intel-based Mac with macOS 10.14 Mojave, 10.15 Catalina, and 11.6 Big Sur. There may be significant differences on macOS 10.13 High Sierra and earlier.
 # Installation
-**1)** Extract everything to the root folder of the game (it is recommended to back up glut32.dll before replacing it)
+**1)** Extract everything to the root folder of the game (if you've replaced glut32.dll with a custom version, restore the original, as well)
 
 **2)** (optional) Install the official MDATA. M215 to M271 are supported, custom MDATA folders are also supported
 
