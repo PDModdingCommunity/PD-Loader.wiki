@@ -31,7 +31,7 @@
 * Your own dump of PDAFT version "7.10" without any modifications
 * Your own dump of the official MDATA (optional)
 * If you're on Windows 10 or lower:
-    * [→ Visual C++ Redistributable for Visual Studio 2019 or newer</u>](https://support.microsoft.com/en-us/help/2977003/the-latest-supported-visual-c-downloads) (install both the 32-bit and the 64-bit versions)
+    * [→ Visual C++ Runtime / Redistributable for Visual Studio 2019 or newer</u>](https://support.microsoft.com/en-us/help/2977003/the-latest-supported-visual-c-downloads) (install both the 32-bit and the 64-bit versions)
     * [→ .NET Framework 4.8 (or 4.5.2 on Windows Vista)](https://dotnet.microsoft.com/download/dotnet-framework/net48) (for Launcher.dva)
 * [→ The latest release of PD Loader</u>](https://github.com/PDModdingCommunity/PD-Loader/releases)
 
