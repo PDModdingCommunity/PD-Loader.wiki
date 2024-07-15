@@ -67,8 +67,6 @@ To start the game on Windows, just run **diva.exe**.
 ¹ Created manually and converted with PD_Tool.   
 
 ## Additional installation steps (GNU/Linux)
-Working 2.x build: [2.6.5a+](https://github.com/PDModdingCommunity/PD-Loader/releases)   
-Working 3.x build: [PD Loader](https://ci.appveyor.com/api/buildjobs/5kjb3cavl30frnaw/artifacts/PD-Loader-Release-AppVeyor-ecf9b6229862d75eedc83c152679ba096953f2e8.zip), [DivaSound](https://cdn.discordapp.com/attachments/613450757227937792/895388022063910912/DivaSound_downgrade.7z)
 
 4) Install [winehq-devel or winehq-stable](https://wiki.winehq.org/Download). Versions 4.12-5.0 work fine. Versions 5.8-6.5 (and maybe even newer) may be affected by a [bug](https://bugs.winehq.org/show_bug.cgi?id=49897) that prevents .NET Framework from installing. However, that should be fixed in the latest devel version.
 
@@ -120,9 +118,6 @@ If the game crashes, set ``Launcher.dva=0`` in plugins/config.ini under ``[plugi
 
 ## Additional installation steps (macOS)
 (this section is a draft and might contain mistakes)   
-
-Working 2.x build: [2.6.5a+](https://github.com/PDModdingCommunity/PD-Loader/releases)   
-Working 3.x build: [PD Loader](https://ci.appveyor.com/api/buildjobs/5kjb3cavl30frnaw/artifacts/PD-Loader-Release-AppVeyor-ecf9b6229862d75eedc83c152679ba096953f2e8.zip), [DivaSound](https://cdn.discordapp.com/attachments/613450757227937792/895388022063910912/DivaSound_downgrade.7z)
 
 4) Open a terminal window and install [Homebrew](https://brew.sh/)
 
@@ -181,7 +176,7 @@ DivaImGui.dva = 1
 macoscompat.p = 1
 ```
 
-11.2) (optional) On PD Loader 2.5, use [Skyth's No Osage Play Data patch](https://drive.google.com/file/d/1SENXdjCN-2rSqJI8Q_NJewY8Hu-ZR8-W/view?usp=sharing). On PD Loader unstable/3+, disable osage play data (aka baked edit physics or extended data) in Options.    
+11.2) (optional) Use [Skyth's No Osage Play Data patch](https://drive.google.com/file/d/1SENXdjCN-2rSqJI8Q_NJewY8Hu-ZR8-W/view?usp=sharing).    
 
 12) (optional) If the game freezes and desyncs, copy it to the internal SSD. Delete objset, osage_play_data, rob, pv_param, pv_expression, ibl, light_param, particle, and skin_param, if you need to save space. Also, increase the buffer size and periods in DivaSound if it still desyncs.
 
