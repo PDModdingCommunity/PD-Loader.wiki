@@ -40,7 +40,7 @@
 
 **<u>Video tutorials do not and can NOT replace this wiki! Read it if you have any issues, before asking questions.</u>**
 
-¹ Windows Vista support is experimental and currently requires [mfplat.dll (64-bit) from Windows 7](https://cdn.discordapp.com/attachments/531655613969727501/609146259227541572/wmvdecod_6.1.7850.7z) in the game folder, and PD Loader unstable.
+¹ Windows Vista support is experimental and currently requires [mfplat.dll (64-bit) from Windows 7](https://web.archive.org/web/20221031121010/https://cdn.discordapp.com/attachments/531655613969727501/609146259227541572/wmvdecod_6.1.7850.7z) in the game folder, and PD Loader unstable.
 
 ² macOS support is experimental and currently only been tested on Apple M1 with macOS 11 Big Sur and 12 Monterey, and on an Intel-based Mac with macOS 10.14 Mojave, 10.15 Catalina, and 11.6 Big Sur. There may be significant differences on macOS 10.13 High Sierra and earlier.
 # Installation
