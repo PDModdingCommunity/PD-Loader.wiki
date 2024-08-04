@@ -157,7 +157,16 @@ Disconnect all controllers and reboot your computer.
 Alternatively, edit keyconfig.ini with Notepad++ or Wordpad (or any native text editor for GNU/Linux) and comment out (with a '#') MENU_L and MENU_R. Note that you won't be able to use the D-pad in the menus anymore.
 
 ### Noise on self shadows
-Currently, PD Loader 2.5 supports Kepler/Pascal Turing/Ampere GPUs. On some systems (especially on GNU/Linux), you must select your GPU architecture manually.
+PD Loader probably failed to detect your NVIDIA GPU architecture.   
+This is normal on GNU/Linux, but can also happen on Windows if your version of PD Loader is too old, in which case, try updating it.   
+From the Graphics tab, click the "NVIDIA GPU" dropdown and select yours, for example:   
+GTX 750 Ti, 9xx: Maxwell   
+GTX 10xx: Pascal   
+Titan V: Volta/Turing   
+RTX 20xx, GTX 16xx: Turing   
+RTX 30xx: Ampere   
+RTX 40xx: Ada Lovelace   
+Anything newer: try Ada.   
 
 ### Custom patches on Linux
 If no custom patches are detected, try downgrading Wine to version > 4.12 <= 6.0.
