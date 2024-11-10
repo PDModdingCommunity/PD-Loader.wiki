@@ -276,6 +276,7 @@ Please avoid skipping any steps. Everything is possible, as trivial as anything 
 - Clean-reinstall PD Loader (delete the plugins folder before reinstalling)   
 - [Verify your files](2%29+Installation#verification)   
 - Delete all mdata except the official M215, M220, M230, M240, M250, M260, M270, M271   
+- If you don't have mdata, create an empty mdata folder   
 - Close MSI Afterburner/RivaTuner (and/or similar programs) or set it to "Framebuffer" instead of "Viewport"   
 - Disconnect all controllers and virtual input devices   
 - Make sure you have a working default audio output device   
