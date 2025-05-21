@@ -267,7 +267,7 @@ If it still desyncs a little bit, increase the buffer size and periods in DivaSo
 ## The game crashes immediately / white screen
 Please avoid skipping any steps. Everything is possible, as trivial as anything may seem.
 - *(common for **FREEZES AT THE LOADING SCREEN**, DON'T SKIP)* Disable all COM ports (the game may mistake a COM device for the slider and crash) with Device Manager/setserial   
-- *(common for **CRASHES**, DON'T SKIP)* Change the default audio device (if possible, use your NVIDIA graphics card's audio output; otherwise, use your motherboard's). Some audio devices/drivers (especially Focusrite) crash the game, for unknown reasons   
+- *(common for **CRASHES**, DON'T SKIP)* Change the default audio device (if possible, use your NVIDIA graphics card's audio output; otherwise, use your motherboard's). Some audio devices/drivers (especially Focusrite, Steam Streaming Microphone) crash the game, for unknown reasons   
 - *(common, DON'T SKIP)* Disable all other audio devices/interfaces   
 - If you have an **AMD** GPU and you're on **Windows**, make sure your AMD graphics driver is version **22.6.1 or earlier** (22.7.1+ is not supported – [DivaGL](https://github.com/korenkonder/DivaGL/releases) may or may not work as a workaround)
 - If you do use DivaGL, make sure you have the original glut32.dll from the game (see "Verify your files")
