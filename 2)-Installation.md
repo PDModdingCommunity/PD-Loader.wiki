@@ -192,6 +192,7 @@ Use [QuickSFV](https://www.quicksfv.org/index.html) or a similar program to veri
 
 ## QuickSFV 2.36, Windows (and GNU/Linux and macOS with Wine) (recommended)
 Just double click verify_base_game.sfv and verify_mount_data.sfv.
+Make sure there are no Chinese/Japanese/Unicode characters in the game's folder name or path.
 
 ## QuickSFV 3.00, Windows (command line only; do not double click the files, or you won't see the results)
 > quicksfv verify_base_game.sfv
