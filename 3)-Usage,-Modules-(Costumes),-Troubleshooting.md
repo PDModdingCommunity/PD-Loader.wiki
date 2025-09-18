@@ -286,6 +286,8 @@ Please avoid skipping any steps. Everything is possible, as trivial as anything 
 - Disable DivaSound and/or DivaMovie and/or ShaderPatch (temporarily)
 - Disable Novidia (unless you're running the game on AMD graphics)    
 - Remove any Unicode/Chinese characters from the path (especially when using 3rd-party plugins such as DivaImGui)   
+- If you're using DivaGL, even with the Frame Rate Manager, you MUST either force Vsync through your driver (e.g. Adrenalin) or use the FPS limiter. If the frame rate is too high, it can crash randomly    
+- If you're using DivaGL, enable "TaskMovie No Interop" in its config, and enable DivaMovie with just "Force hybrid decoding" in its config    
 - Make sure you have enough free space on the system and game drives   
 - Make sure the root, "ram", and "plugins" folders are writable   
 - Move the game to another drive with/without a different file system if not on the system drive    
