@@ -62,8 +62,9 @@ Files required to make the MDATA available in the game are included¹ ("ram/data
 
 Now [verify your game data](#verification), then see the next page for troubleshooting and controller configuration. See [Known issues](3%29+Usage%2C+Modules+%28Costumes%29%2C+Troubleshooting#known-issues), as well.
 
-⚠️ Make sure your antivirus doesn't block or delete plugins/TLAC.dva.
-Also, install DivaGL now, if you're not using an NVIDIA GPU. You should also enable "TaskMovie No Interop" in Plugins and patches -> DivaGL [Config]
+⚠️ Make sure your antivirus doesn't block or delete plugins/TLAC.dva.   
+
+Also, install DivaGL now, if you're not using an NVIDIA GPU. You should also enable "TaskMovie No Interop" in Plugins and patches -> DivaGL [Config]; you should also limit the FPS to 60 or set the refresh rate to 60 Hz and force VSync through AMD Adrenalin or Intel Graphics Software if the menus run too fast and crash.
 
 To start the game on Windows, just run **diva.exe**.
 
